@@ -1,3 +1,5 @@
+All I did is to add some delay to the poll cycle, that's good enough for me to balance between load and responsive.
+
 ```python
 #!/usr/bin/env python
 # coding: utf-8
