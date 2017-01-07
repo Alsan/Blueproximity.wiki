@@ -1,5 +1,12 @@
 All I did is to add some delay to the poll cycle, that's good enough for me to balance between load and responsive.
 
+What I've tried to improve the accuracy of the proximity include:
+- calculate the moving average with a lengthy array (16 bytes)
+- calculate the Mode of the history RSSI
+- using the absolute running average as the distance measurement
+
+but all these seem not better than the recent implementation.
+
 ```python
 #!/usr/bin/env python
 # coding: utf-8
