@@ -7,6 +7,8 @@ What I've tried to improve the accuracy of the proximity include:
 
 but all these seem not better than the recent implementation.
 
+Side reading about [Proximity And RSSI](https://blog.bluetooth.com/proximity-and-rssi)
+
 ```python
 #!/usr/bin/env python
 # coding: utf-8
